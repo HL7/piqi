@@ -7,9 +7,6 @@
 <artifactPageExtension value="-definitions"/>
 <artifactPageExtension value="-examples"/>
 <artifactPageExtension value="-mappings"/>
-<artifact id="Binary/piqi-sam-attr-isvaliddate" key="Binary-piqi-sam-attr-isvaliddate" name="Attribute is Valid Date SAM"/>
-<artifact id="Binary/piqi-rubric-eob-c4bb-inpatient" key="Binary-piqi-rubric-eob-c4bb-inpatient" name="C4BB Inpatient EOB Rubric"/>
-<artifact id="Binary/piqi-sam-lab-plausibleunit-loinc-v1" key="Binary-piqi-sam-lab-plausibleunit-loinc-v1" name="Lab Result Unit is Plausible (LOINC) SAM"/>
 <artifact id="ValueSet/piqi-attribute-type" key="ValueSet-piqi-attribute-type" name="PIQI Attribute Type"/>
 <artifact id="CodeSystem/piqi-attribute-type" key="CodeSystem-piqi-attribute-type" name="PIQI Attribute Type"/>
 <artifact id="ValueSet/piqi-cardinality" key="ValueSet-piqi-cardinality" name="PIQI Cardinality"/>
@@ -34,7 +31,6 @@
 <artifact id="StructureDefinition/PIQISAM" key="StructureDefinition-PIQISAM" name="PIQI Simple Assessment Module"/>
 <artifact id="StructureDefinition/PIQIClinicalModel" key="StructureDefinition-PIQIClinicalModel" name="Patient Clinical Model 1.0"/>
 <artifact id="StructureDefinition/PIQIEOBModel" key="StructureDefinition-PIQIEOBModel" name="Patient EOB Model"/>
-<artifact id="Binary/piqi-rubric-uscdi-v31" key="Binary-piqi-rubric-uscdi-v31" name="USCDI v3.1 Aligned Rubric"/>
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page key="about" name="About"/>
