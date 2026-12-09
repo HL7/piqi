@@ -29,8 +29,6 @@
 <artifact id="ValueSet/piqi-scoring-effect" key="ValueSet-piqi-scoring-effect" name="PIQI Scoring Effect"/>
 <artifact id="CodeSystem/piqi-scoring-effect" key="CodeSystem-piqi-scoring-effect" name="PIQI Scoring Effect"/>
 <artifact id="StructureDefinition/PIQISAM" key="StructureDefinition-PIQISAM" name="PIQI Simple Assessment Module"/>
-<artifact id="StructureDefinition/PIQIClinicalModel" key="StructureDefinition-PIQIClinicalModel" name="Patient Clinical Model 1.0"/>
-<artifact id="StructureDefinition/PIQIEOBModel" key="StructureDefinition-PIQIEOBModel" name="Patient EOB Model"/>
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page key="about" name="About"/>

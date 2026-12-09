@@ -5,7 +5,7 @@
 
 CodeSystem: PIQISAMInputType
 Id: piqi-sam-input-type
-Title: "PIQI SAM Input Type"
+Title: "PIQI SAM Input Type Code System"
 Description: "The type of entity that a SAM expects as input"
 * ^status = #active
 * ^caseSensitive = true
@@ -20,7 +20,7 @@ Description: "The type of entity that a SAM expects as input"
 
 ValueSet: PIQISAMInputTypeVS
 Id: piqi-sam-input-type
-Title: "PIQI SAM Input Type"
+Title: "PIQI SAM Input Type Value Set"
 Description: "The type of entity that a SAM expects as input"
 * ^status = #active
 * ^experimental = false
@@ -28,7 +28,7 @@ Description: "The type of entity that a SAM expects as input"
 
 CodeSystem: PIQISAMExecutionType
 Id: piqi-sam-execution-type
-Title: "PIQI SAM Execution Type"
+Title: "PIQI SAM Execution Type Code System"
 Description: "The nature of the machinery that executes a SAM"
 * ^status = #active
 * ^caseSensitive = true
@@ -42,7 +42,7 @@ Description: "The nature of the machinery that executes a SAM"
 
 ValueSet: PIQISAMExecutionTypeVS
 Id: piqi-sam-execution-type
-Title: "PIQI SAM Execution Type"
+Title: "PIQI SAM Execution Type Value Set"
 Description: "The nature of the machinery that executes a SAM"
 * ^status = #active
 * ^experimental = false

@@ -13,7 +13,7 @@ Expression: "matches('^[a-z][A-Za-z0-9]*$')"
 
 CodeSystem: PIQICardinality
 Id: piqi-cardinality
-Title: "PIQI Cardinality"
+Title: "PIQI Cardinality Code System"
 Description: "The cardinality of a data class in a PIQI model"
 * ^status = #active
 * ^caseSensitive = true
@@ -25,7 +25,7 @@ Description: "The cardinality of a data class in a PIQI model"
 
 ValueSet: PIQICardinalityVS
 Id: piqi-cardinality
-Title: "PIQI Cardinality"
+Title: "PIQI Cardinality Value Set"
 Description: "The cardinality of a data class in a PIQI model"
 * ^status = #active
 * ^experimental = false
@@ -33,7 +33,7 @@ Description: "The cardinality of a data class in a PIQI model"
 
 CodeSystem: PIQIAttributeType
 Id: piqi-attribute-type
-Title: "PIQI Attribute Type"
+Title: "PIQI Attribute Type Code System"
 Description: "The type of an attribute in a PIQI model. Data Class and Element are pseudo-attribute types used for the data class itself and for a single element of the data class"
 * ^status = #active
 * ^caseSensitive = true
@@ -47,7 +47,7 @@ Description: "The type of an attribute in a PIQI model. Data Class and Element a
 
 ValueSet: PIQIAttributeTypeVS
 Id: piqi-attribute-type
-Title: "PIQI Attribute Type"
+Title: "PIQI Attribute Type Value Set"
 Description: "The type of an attribute in a PIQI model"
 * ^status = #active
 * ^experimental = false
