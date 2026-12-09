@@ -187,10 +187,8 @@ The PIQI Alliance Member unique identifier.
 
 ### SAM Definition Format
 
-PIQI implementations exchange SAM definitions in a JSON format, which is defined by the [PIQI Simple Assessment Module](StructureDefinition-PIQISAM.html) logical model. The following examples show SAM definitions in this format:
+PIQI implementations exchange SAM definitions in a JSON format, which is defined by the [PIQI Simple Assessment Module](StructureDefinition-PIQISAM.html) logical model. 
 
-- A primitive SAM: [Attribute is Valid Date](Binary-piqi-sam-attr-isvaliddate.html)
-- A stored procedure SAM for lab result unit plausibility based on Logical Observation Identifiers Names and Codes (LOINC): [Lab Result Unit is Plausible (LOINC)](Binary-piqi-sam-lab-plausibleunit-loinc-v1.html)
 
 ### Standard Simple Assessment Modules
 

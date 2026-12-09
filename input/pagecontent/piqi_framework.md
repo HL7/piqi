@@ -30,7 +30,7 @@ tr {
 
 ### PIQI Data Models
 
-The PIQI Framework depends on a patient-oriented, flat-data class collection information model. Depending on the use case, the structure of the model—including its [data classes](glossary.html#data-class) and [attribute](glossary.html#data-attribute) details—may vary. For example, the [PIQI Clinical Data Model](piqi_model_clinical.html) is designed to evaluate clinical information exchanged about a patient, so its data classes and attributes reflect common clinical data elements. In contrast, the [PIQI Claims Data Model](piqi_model_claims.html) includes data classes and attributes typically associated with claims information. The PIQI Framework functions consistently across different models, provided the model remains flat, includes a patient demographics element, and uses [attribute types](piqi_model_of_models.html#piqi-attribute-types) that align with the framework’s design.
+The PIQI Framework depends on a patient-oriented, flat-data class collection information model. Depending on the use case, the structure of the model—including its [data classes](glossary.html#data-class) and [attribute](glossary.html#data-attribute) details—may vary. For example, the PIQI Clinical Data Model is designed to evaluate clinical information exchanged about a patient, so its data classes and attributes reflect common clinical data elements. In contrast, the PIQI Claims Data Model includes data classes and attributes typically associated with claims information. The PIQI Framework functions consistently across different models, provided the model remains flat, includes a patient demographics element, and uses attribute types that align with the framework’s design.
 
 <span width="100%">
 <img src="piqi_data_model.png" alt="PIQI Flattened Data Model" width="100%" />
@@ -43,8 +43,8 @@ The PIQI Framework is not tied to any particular model. It is applied to whateve
 
 This specification provides two models, both suitable for use by communities in the United States:
 
-- The [PIQI Clinical Data Model](piqi_model_clinical.html), for the clinical data exchanged about a patient, aligned with USCDI and based on US Core
-- The [PIQI Claims Data Model](piqi_model_claims.html), for claims and Explanation of Benefits data, based on the Common Payer Consumer Data Set (CPCDS)
+- The PIQI Clinical Data Model, for the clinical data exchanged about a patient, aligned with USCDI and based on US Core
+- The PIQI Claims Data Model, for claims and Explanation of Benefits data, based on the Common Payer Consumer Data Set (CPCDS)
 
 These two models are the only US-specific content in this guide.
 
