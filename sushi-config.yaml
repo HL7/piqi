@@ -113,7 +113,7 @@ menu:
     About: about.html
     Propose New Rubric: propose.html
     Confluence Project: https://confluence.hl7.org/spaces/CGP/pages/345544532/Patient+Information+Quality+Improvement+PIQI+Framework
-    Propose a Change: https://jira.hl7.org/secure/CreateIssueDetails!init.jspa?pid=12501&issuetype=10600&customfield_11302=OTHER-piqi-framework
+    Propose a Change: https://jira.hl7.org/secure/CreateIssueDetails!init.jspa?pid=12501&amp;issuetype=10600&amp;customfield_11302=OTHER-piqi-framework
     Discussion Forum: https://chat.fhir.org/#narrow/channel/523549-PIQI
 
   Change Log: changes.html
