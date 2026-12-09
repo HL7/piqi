@@ -48,7 +48,7 @@ This specification provides two models, both suitable for use by communities in 
 
 These two models are the only US-specific content in this guide.
 
-All PIQI models are built from the same parts - a root entity, data classes, attributes and roles - and follow the same rules. These are described by the [PIQI model of models](piqi_model_of_models.html), which is defined as the logical model [PIQI Model Definition](StructureDefinition-PIQIModelDefinition.html). This is also the format in which PIQI models are exchanged between PIQI implementations. PIQI models can also be defined as FHIR logical models, as the models in this specification are; the profile [PIQI Model StructureDefinition](StructureDefinition-piqi-model-structuredefinition.html) enforces the model of models on these logical models.
+All PIQI models are built from the same parts - a root entity, data classes, attributes and roles - and follow the same rules. These are described by the PIQI model of models, which is defined as the logical model [PIQI Model Definition](StructureDefinition-PIQIModelDefinition.html). This is also the format in which PIQI models are exchanged between PIQI implementations. PIQI models can also be defined as FHIR logical models, as the models in this specification are; the profile [PIQI Model StructureDefinition](StructureDefinition-piqi-model-structuredefinition.html) enforces the model of models on these logical models.
 
 ### Code System Identifiers in PIQI
 
