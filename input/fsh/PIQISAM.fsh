@@ -3,51 +3,6 @@
 // the 'Anatomy of a SAM' (sams.md) describes but the schema omits added as optional properties.
 // This logical model is the definition of the JSON format: element names are JSON property names
 
-CodeSystem: PIQISAMInputType
-Id: piqi-sam-input-type
-Title: "PIQI SAM Input Type Code System"
-Description: "The type of entity that a SAM expects as input"
-* ^status = #active
-* ^caseSensitive = true
-* ^experimental = false
-* #Simple_Attribute "Simple Attribute" "A simple string attribute"
-* #Codeable_Concept_Attribute "Codeable Concept Attribute" "A codeable concept attribute"
-* #Observation_Value "Observation Value" "An observation value attribute"
-* #Ranged_Value "Ranged Value" "A range value attribute"
-* #Element "Element" "An element (a single instance of a data class): a collection of attributes"
-* #Data_Class "Data Class" "A data class: a collection of elements"
-* #Patient "Patient" "The entire patient container"
-
-ValueSet: PIQISAMInputTypeVS
-Id: piqi-sam-input-type
-Title: "PIQI SAM Input Type Value Set"
-Description: "The type of entity that a SAM expects as input"
-* ^status = #active
-* ^experimental = false
-* include codes from system PIQISAMInputType
-
-CodeSystem: PIQISAMExecutionType
-Id: piqi-sam-execution-type
-Title: "PIQI SAM Execution Type Code System"
-Description: "The nature of the machinery that executes a SAM"
-* ^status = #active
-* ^caseSensitive = true
-* ^experimental = false
-* #Primitive_Logic "Primitive Logic" "The execution is primitive logic that is hard wired into the PIQI Framework"
-* #Regex_Pattern "Regex Pattern" "The execution is primitive logic that uses a regular expression to match reference data"
-* #Stored_Procedure "Stored Procedure" "The execution uses a Structured Query Language (SQL) stored procedure"
-* #RESTful_Service "RESTful Service" "The execution calls a RESTful service"
-* #Value_Set_Enum "Value Set (Enumerated)" "The execution uses a value set of enumerated strings"
-* #Value_Set_Code "Value Set (Coded)" "The execution uses a value set of codings"
-
-ValueSet: PIQISAMExecutionTypeVS
-Id: piqi-sam-execution-type
-Title: "PIQI SAM Execution Type Value Set"
-Description: "The nature of the machinery that executes a SAM"
-* ^status = #active
-* ^experimental = false
-* include codes from system PIQISAMExecutionType
-
 Logical: PIQISAM
 Id: PIQISAM
 Title: "PIQI Simple Assessment Module"
@@ -60,7 +15,6 @@ Description: "The format in which the definition of a PIQI Simple Assessment Mod
 * description 1..1 string "Description of the SAM" "A brief description of the purpose of the SAM, with a detailed explanation of the logic used to perform the assessment. The property is always present, but may be null."
 * insert JsonNullable(description)
 * inputType 1..1 code "Type of entity the SAM assesses" "The type of entity that the SAM expects as input. The property is always present, but may be null."
-* inputType from PIQISAMInputTypeVS (extensible)
 * insert JsonNullable(inputType)
 * failName 1..1 string "Label used when the SAM fails" "The alias for the SAM that is used when communicating that the SAM has failed. This is typically the reciprocal of the success name (e.g. 'Is not populated'). The property is always present, but may be null."
 * insert JsonNullable(failName)
@@ -70,7 +24,6 @@ Description: "The format in which the definition of a PIQI Simple Assessment Mod
 * insert JsonNullable(conditionalSamMnemonic)
 * hdqtDimensionMnemonic 1..1 string "HDQT dimension the SAM assesses" "The Healthcare Data Quality Taxonomy (HDQT) dimension that this SAM is bound to (e.g. Availability.Populated)."
 * executionTypeMnemonic 1..1 code "How the SAM is executed" "The nature of the machinery that executes the SAM."
-* executionTypeMnemonic from PIQISAMExecutionTypeVS (extensible)
 * executionReference 0..1 string "Information needed to execute the SAM" "The information necessary to execute the SAM, depending on the execution type: blank for Primitive_Logic, the stored procedure name for Stored_Procedure, the endpoint URL for RESTful_Service, and the value set identifier for the value set execution types. May be null."
 * insert JsonNullable(executionReference)
 * createdDateTime 1..1 string "When the SAM was created" "The date and time the SAM was created. The property is always present, but may be null (e.g. for primitive SAMs)."
@@ -96,4 +49,3 @@ Description: "The format in which the definition of a PIQI Simple Assessment Mod
 * parameters.parameterName 1..1 string "Name of the parameter" "Human-readable display name of the parameter."
 * parameters.parameterDescription 0..1 string "Description of the parameter" "The description of the nature and purpose of the parameter."
 * parameters.parameterValueTypeName 1..1 code "Code System | Content Set | Simple List (CSV)" "The data/value type of the parameter, indicating how the value provided for the parameter should be interpreted."
-* parameters.parameterValueTypeName from PIQIParameterValueTypeVS (required)

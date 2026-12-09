@@ -16,14 +16,6 @@
 <artifact id="StructureDefinition/piqi-model-version" key="StructureDefinition-piqi-model-version" name="PIQI Model Version"/>
 <artifact id="StructureDefinition/PIQIObservationValue" key="StructureDefinition-PIQIObservationValue" name="PIQI Observation Value"/>
 <artifact id="StructureDefinition/PIQIRangeValue" key="StructureDefinition-PIQIRangeValue" name="PIQI Range Value"/>
-<artifact id="CodeSystem/piqi-sam-execution-type" key="CodeSystem-piqi-sam-execution-type" name="PIQI SAM Execution Type Code System"/>
-<artifact id="ValueSet/piqi-sam-execution-type" key="ValueSet-piqi-sam-execution-type" name="PIQI SAM Execution Type Value Set"/>
-<artifact id="CodeSystem/piqi-sam-input-type" key="CodeSystem-piqi-sam-input-type" name="PIQI SAM Input Type Code System"/>
-<artifact id="ValueSet/piqi-sam-input-type" key="ValueSet-piqi-sam-input-type" name="PIQI SAM Input Type Value Set"/>
-<artifact id="CodeSystem/piqi-parameter-value-type" key="CodeSystem-piqi-parameter-value-type" name="PIQI SAM Parameter Value Type Code System"/>
-<artifact id="ValueSet/piqi-parameter-value-type" key="ValueSet-piqi-parameter-value-type" name="PIQI SAM Parameter Value Type Value Set"/>
-<artifact id="CodeSystem/piqi-scoring-effect" key="CodeSystem-piqi-scoring-effect" name="PIQI Scoring Effect Code System"/>
-<artifact id="ValueSet/piqi-scoring-effect" key="ValueSet-piqi-scoring-effect" name="PIQI Scoring Effect Value Set"/>
 <artifact id="StructureDefinition/PIQISAM" key="StructureDefinition-PIQISAM" name="PIQI Simple Assessment Module"/>
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
