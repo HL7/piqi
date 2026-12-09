@@ -1,1 +1,0 @@
-PIQI Logical Model

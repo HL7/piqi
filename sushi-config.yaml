@@ -53,20 +53,10 @@ pages:
     title: Operation Conformance
   conformance-endpoint.md:
     title: Endpoint Conformance
-  piqi_model.md:
-    title: PIQI Model
-  evaluation.md:
-    title: Evaluation
-  sam.md: 
-    title: Simple Assessment Module (SAM)
   sams.md:
     title: SAM Library
   fhir_artifacts.md:
     title: FHIR Artifacts
-  clinical_model_rubric.md:
-    title: Clinical Model/Rubric
-  claims_model_rubric.md:
-    title: Claims Model/Rubric
   artifacts.md:
     title: PIQI Artifacts
   about.md:
@@ -96,13 +86,11 @@ menu:
     Endpoint Conformance: conformance-endpoint.html
   
   Artifacts: 
-    PIQI Model: piqi_model.html
-    PIQI Rubric: evaluation.html
-    Simple Assessment Module (SAM): sam.html
+    PIQI Model: StructureDefinition-PIQIModelDefinition.html
+    PIQI Rubric: StructureDefinition-PIQIRubric.html
+    Simple Assessment Module (SAM): StructureDefinition-PIQISAM.html
     SAM Library: sams.html
     FHIR Artifacts: fhir_artifacts.html
-    Clinical Model/Rubric: clinical_model_rubric.html
-    Claims Models/Rubric: claims_model_rubric.html
 
   Support:
     About: about.html

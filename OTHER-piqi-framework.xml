@@ -21,12 +21,10 @@
 <page key="many" name="(many)"/>
 <page key="about" name="About"/>
 <page key="changes" name="Change History"/>
-<page key="claims_model_rubric" name="Claims Model/Rubric"/>
-<page key="clinical_model_rubric" name="Clinical Model/Rubric"/>
 <page deprecated="true" key="conformance" name="Conformance"/>
 <page key="requirements_and_use_case" name="Data Quality Use Cases"/>
 <page key="conformance-endpoint" name="Endpoint Conformance"/>
-<page key="evaluation" name="Evaluation"/>
+<page deprecated="true" key="evaluation" name="Evaluation"/>
 <page key="fhir_artifacts" name="FHIR Artifacts"/>
 <page key="guidance" name="General Guidance"/>
 <page key="getting_started" name="Getting Started with the PIQI Framework"/>
@@ -38,9 +36,7 @@
 <page key="background" name="PIQI Background"/>
 <page key="piqi_framework" name="PIQI Framework"/>
 <page key="glossary" name="PIQI Glossary"/>
-<page key="piqi_model" name="PIQI Model"/>
 <page key="propose" name="Propose New Rubric"/>
 <page key="sams" name="SAM Library"/>
-<page key="sam" name="Simple Assessment Module (SAM)"/>
 <page key="toc" name="Table of Contents"/>
 </specification>

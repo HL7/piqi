@@ -1,1 +1,0 @@
-This is where the clinical model and rubric go
