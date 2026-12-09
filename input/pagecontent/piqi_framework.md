@@ -373,7 +373,7 @@ Software Components
 
 ### PIQI Alliance as a Community of Practice
 
-The **PIQI Alliance** serves as the community of practice to support the implementation and collaborative evolution of the PIQI Framework. The Alliance aspires to bring together stakeholders—such as healthcare organizations, vendors, and standards bodies—who share a common interest in improving patient data quality. Through encapsulated, portable, data-driven components and the ability to share knowledge and assets, the PIQI Alliance has the potential to accelerate the adoption and ongoing refinement of the framework.
+The **PIQI Alliance** serves as the community of practice to support the implementation and collaborative evolution of the PIQI Framework. The Alliance aspires to bring together stakeholders such as healthcare organizations, vendors, payers and standards bodies—who share a common interest in improving patient data quality. Through encapsulated, portable, data-driven components and the ability to share knowledge and assets, the PIQI Alliance has the potential to accelerate the adoption and ongoing refinement of the framework.
 
 ### PIQI Model Extensions
 
