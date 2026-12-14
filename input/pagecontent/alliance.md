@@ -1,3 +1,10 @@
+<style>
+td, th {
+   border: 1px solid black!important;
+   max-width:500px;
+}
+</style>
+
 ### PIQI Alliance and the HL7 PIQI Framework
 
 This page describes how the PIQI Alliance relates to this guide. It covers which material is published by HL7, which material is maintained by the Alliance, and how implementers should treat each.
