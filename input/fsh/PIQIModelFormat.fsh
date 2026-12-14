@@ -1,6 +1,10 @@
 // The PIQI model definition format: the JSON format in which PIQI models are exchanged
 // between PIQI implementations (formerly described by piqi-model-schema.json)
 
+RuleSet: JsonEmptyArrayEither(path)
+* {path} ^extension[+].url = "http://hl7.org/fhir/tools/StructureDefinition/json-empty-behavior"
+* {path} ^extension[=].valueCode = #either
+
 Invariant: pqi-mnemonic
 Description: "Mnemonics are upper case letters, digits and underscores"
 Severity: #error
@@ -37,6 +41,8 @@ Description: "The format in which a PIQI model is defined and exchanged between 
 * dataClasses.shortName 1..1 string "Abbreviated name of the data class" "Abbreviated display name for the data class."
 * dataClasses.fieldName 1..1 string "Property name in payloads" "camelCase field/property name used for the data class in data payloads."
 * dataClasses.fieldName obeys pqi-fieldname
+* dataClasses.path 0..* string "Source data mapping guidance" "Paths providing mapping guidance from source data to this data class."
+* insert JsonEmptyArrayEither(dataClasses.path)
 * dataClasses.isInherited 1..1 boolean "Inherited from the base model?" "Whether the data class is inherited from a base model."
 * dataClasses.sequence 1..1 positiveInt "Order of the data class" "Ordering position of the data class within the model."
 * dataClasses.cardinality 1..1 BackboneElement "Cardinality of the data class" "The cardinality of the data class in the root entity."
@@ -49,6 +55,8 @@ Description: "The format in which a PIQI model is defined and exchanged between 
 * dataClasses.attributes.shortName 1..1 string "Abbreviated name of the attribute" "Abbreviated display name for the attribute."
 * dataClasses.attributes.fieldName 1..1 string "Property name in payloads" "camelCase field/property name used for the attribute in data payloads."
 * dataClasses.attributes.fieldName obeys pqi-fieldname
+* dataClasses.attributes.path 0..* string "Source data mapping guidance" "Paths providing mapping guidance from source data to this attribute."
+* insert JsonEmptyArrayEither(dataClasses.attributes.path)
 * dataClasses.attributes.description 1..1 string "Description of the attribute" "Free-text description of the attribute's meaning. The property is always present, but may be null."
 * insert JsonNullable(dataClasses.attributes.description)
 * dataClasses.attributes.sequence 1..1 positiveInt "Order of the attribute" "Ordering position of the attribute within its data class."
