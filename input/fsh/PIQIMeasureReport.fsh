@@ -167,7 +167,7 @@ Profile: PIQIMeasureReport
 Parent: MeasureReport
 Id: piqi-measure-report
 Title: "PIQI MeasureReport"
-Description: "An R4 MeasureReport describing the quality evaluation of one message against a PIQI rubric. The referenced FHIR Measure defines the interpretation of the reported groups and populations; the PIQI rubric itself is not a FHIR Measure."
+Description: "An R4 MeasureReport describing the quality evaluation of one message against a PIQI rubric. A complete report contains an overall message result and may include separate results for data classes in that message. The referenced FHIR Measure defines the interpretation of the reported groups and populations; the PIQI rubric itself is not a FHIR Measure."
 * ^status = #draft
 * status from http://hl7.org/fhir/ValueSet/measure-report-status (required)
 * type = #summary
@@ -189,6 +189,10 @@ Description: "An R4 MeasureReport describing the quality evaluation of one messa
 * group ^slicing.discriminator.path = "code"
 * group ^slicing.rules = #closed
 * group contains message 0..1 and dataClass 0..*
+* group[message] ^short = "Overall result for the evaluated message"
+* group[message] ^definition = "The overall score and supporting counts for the evaluated message, across the applicable criterion evaluations. Required when the report status is complete."
+* group[dataClass] ^short = "Optional result for a data class in the message"
+* group[dataClass] ^definition = "A score and supporting counts for criterion evaluations within a named data class in the same message. A report may omit data-class results or include multiple data-class groups. Each group identifies its data class and instance count and reports the score, numerator, denominator, weighted results, and critical failure count for that data class. These results use separate MeasureReport groups, not a prescribed data-class stratifier."
 * group.code 1..1
 * group.extension contains
     PIQICriticalFailureCount named criticalFailureCount 1..1 and

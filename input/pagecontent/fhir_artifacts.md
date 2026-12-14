@@ -18,6 +18,12 @@ FHIR R4 requires a `MeasureReport.measure` canonical and a reporting `period`, n
 | `informationalResults` | Repeating informational result extensions, each grouping criterion details by data class |
 | `detectionResults`, `plausibilityResults` | Repeating extensions; each value is one JSON object serialized as a string, pending defined item structures |
 
+#### Results by data class
+
+A complete report contains one overall message group. It may also contain zero or more separate `data-class` groups, each reporting results for a named data class within that same message. These are separate MeasureReport groups, not a prescribed `group.stratifier`. The overall group covers applicable evaluations across the message; each data-class group covers those within its named class.
+
+Each data-class group includes the class name, its instance count, the unweighted percentage, passing and applicable evaluation counts, weighted numerator and denominator, weighted percentage, and critical failure count. Omitting a data-class group means its result was not reported, not that its score or instance count is zero. The referenced Measure must define the groups and their interpretation.
+
 Empty result arrays are represented by absence of the corresponding repeating element. An informational group with an empty `evaluationList` retains its data class name. A report with `status = error` contains no score groups: FHIR states that score data is not available until the report is complete. The score schema requires `scoringData` even when `succeeded` is false, despite describing it as present on success; error reports therefore cannot preserve score groups supplied in such an input. An implementation needing lossless exchange of that case must retain the original score result separately.
 
 Counts and elapsed milliseconds use FHIR `unsignedInt`, whose range is smaller than the schema's unrestricted nonnegative integers. The profile does not define the score for a zero denominator, recalculate scores, or assume a rounding rule beyond the schema's whole-number percentages. Detection and plausibility JSON strings must contain objects; their contents are opaque and are not validated by this profile. FHIR strings cannot represent empty strings, so empty schema strings likewise require separate handling.
