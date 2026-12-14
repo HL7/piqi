@@ -22,6 +22,8 @@ PIQI implementations exchange model definitions in a JSON format, which is descr
 
 In this format, each data class has two additional pseudo-attributes, with the attribute types Data Class (`CLS`) and Element (`ELM`), that describe the data class itself and a single element of the data class.
 
+Data classes and attributes can each include an optional `path` array with zero or more strings providing mapping guidance from source data. The paths in the [laboratory example](piqi-model-lab-example.json) refer to FHIR elements; other source formats may use different path conventions.
+
 {% include StructureDefinition-PIQIModelDefinition-diff.xhtml %}
 
 ### PIQI Attribute Types
