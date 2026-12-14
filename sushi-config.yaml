@@ -15,7 +15,7 @@ extension:
   - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-wg
     valueCode: cgp
 version: 2.0.0-ballot
-fhirVersion: 5.0.0
+fhirVersion: 4.0.1
 copyrightYear: 2026+
 releaseLabel: STU 2 Ballot
 publisher:
@@ -90,6 +90,7 @@ menu:
     PIQI Rubric: StructureDefinition-PIQIRubric.html
     Simple Assessment Module (SAM): StructureDefinition-PIQISAM.html
     SAM Library: sams.html
+    PIQI Examples: artifacts.html
     FHIR Artifacts: fhir_artifacts.html
 
   Support:
