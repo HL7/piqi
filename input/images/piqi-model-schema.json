@@ -136,6 +136,11 @@
           "type": "string",
           "description": "camelCase field/property name used in data payloads."
         },
+        "path": {
+          "type": "array",
+          "description": "Paths providing mapping guidance from source data to this attribute.",
+          "items": { "type": "string" }
+        },
         "description": {
           "type": ["string", "null"],
           "description": "Free-text description of the attribute's meaning."
@@ -225,6 +230,11 @@
         "fieldName": {
           "type": "string",
           "description": "camelCase field/property name used in data payloads."
+        },
+        "path": {
+          "type": "array",
+          "description": "Paths providing mapping guidance from source data to this data class.",
+          "items": { "type": "string" }
         },
         "isInherited": {
           "type": "boolean",

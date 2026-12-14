@@ -7,16 +7,36 @@
 <artifactPageExtension value="-definitions"/>
 <artifactPageExtension value="-examples"/>
 <artifactPageExtension value="-mappings"/>
+<artifact id="MeasureReport/piqi-measure-report-example" key="MeasureReport-piqi-measure-report-example" name="Example PIQI Laboratory MeasureReport"/>
+<artifact id="MeasureReport/piqi-measure-report-partial-example" key="MeasureReport-piqi-measure-report-partial-example" name="Example PIQI Laboratory MeasureReport with Failures"/>
+<artifact id="MeasureReport/piqi-measure-report-error-example" key="MeasureReport-piqi-measure-report-error-example" name="Example Unsuccessful PIQI MeasureReport"/>
+<artifact id="StructureDefinition/piqi-channel" key="StructureDefinition-piqi-channel" name="PIQI Channel Mnemonic"/>
 <artifact id="StructureDefinition/PIQICodeableConcept" key="StructureDefinition-PIQICodeableConcept" name="PIQI Codeable Concept"/>
 <artifact id="StructureDefinition/PIQICoding" key="StructureDefinition-PIQICoding" name="PIQI Coding"/>
+<artifact id="StructureDefinition/piqi-critical-failure-count" key="StructureDefinition-piqi-critical-failure-count" name="PIQI Critical Failure Count"/>
+<artifact id="StructureDefinition/piqi-instance-count" key="StructureDefinition-piqi-instance-count" name="PIQI Data Class Instance Count"/>
+<artifact id="StructureDefinition/piqi-data-class-name" key="StructureDefinition-piqi-data-class-name" name="PIQI Data Class Name"/>
+<artifact id="StructureDefinition/piqi-provider-id" key="StructureDefinition-piqi-provider-id" name="PIQI Data Provider Identifier"/>
+<artifact id="StructureDefinition/piqi-source-id" key="StructureDefinition-piqi-source-id" name="PIQI Data Source Identifier"/>
+<artifact id="StructureDefinition/piqi-detection-result" key="StructureDefinition-piqi-detection-result" name="PIQI Detection Result"/>
 <artifact id="StructureDefinition/PIQIRubric" key="StructureDefinition-PIQIRubric" name="PIQI Evaluation Rubric"/>
+<artifact id="StructureDefinition/piqi-rubric-name" key="StructureDefinition-piqi-rubric-name" name="PIQI Evaluation Rubric Name"/>
+<artifact id="StructureDefinition/piqi-informational-result" key="StructureDefinition-piqi-informational-result" name="PIQI Informational Result"/>
+<artifact id="StructureDefinition/piqi-measure-report" key="StructureDefinition-piqi-measure-report" name="PIQI MeasureReport"/>
+<artifact id="StructureDefinition/piqi-message-id" key="StructureDefinition-piqi-message-id" name="PIQI Message Identifier"/>
 <artifact id="StructureDefinition/PIQIModelDefinition" key="StructureDefinition-PIQIModelDefinition" name="PIQI Model Definition"/>
 <artifact id="StructureDefinition/piqi-model-structuredefinition" key="StructureDefinition-piqi-model-structuredefinition" name="PIQI Model StructureDefinition"/>
 <artifact id="StructureDefinition/piqi-model-type" key="StructureDefinition-piqi-model-type" name="PIQI Model Type"/>
 <artifact id="StructureDefinition/piqi-model-version" key="StructureDefinition-piqi-model-version" name="PIQI Model Version"/>
 <artifact id="StructureDefinition/PIQIObservationValue" key="StructureDefinition-PIQIObservationValue" name="PIQI Observation Value"/>
+<artifact id="StructureDefinition/piqi-plausibility-result" key="StructureDefinition-piqi-plausibility-result" name="PIQI Plausibility Result"/>
 <artifact id="StructureDefinition/PIQIRangeValue" key="StructureDefinition-PIQIRangeValue" name="PIQI Range Value"/>
+<artifact id="CodeSystem/piqi-result-group" key="CodeSystem-piqi-result-group" name="PIQI Result Group"/>
+<artifact id="StructureDefinition/piqi-elapsed-time" key="StructureDefinition-piqi-elapsed-time" name="PIQI Scoring Elapsed Time"/>
 <artifact id="StructureDefinition/PIQISAM" key="StructureDefinition-PIQISAM" name="PIQI Simple Assessment Module"/>
+<artifact id="StructureDefinition/piqi-weighted-denominator" key="StructureDefinition-piqi-weighted-denominator" name="PIQI Weighted Denominator"/>
+<artifact id="StructureDefinition/piqi-weighted-numerator" key="StructureDefinition-piqi-weighted-numerator" name="PIQI Weighted Numerator"/>
+<artifact id="StructureDefinition/piqi-weighted-score" key="StructureDefinition-piqi-weighted-score" name="PIQI Weighted Score"/>
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page key="about" name="About"/>
