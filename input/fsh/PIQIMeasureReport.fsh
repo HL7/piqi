@@ -64,15 +64,15 @@ Extension: PIQIRubricName
 Id: piqi-rubric-name
 Title: "PIQI Evaluation Rubric Name"
 Description: "Name of the non-FHIR rubric used for the evaluation."
-Context: MeasureReport
+Context: MeasureReport, OperationOutcome
 * value[x] 1..1
 * value[x] only string
 
 Extension: PIQIMessageId
 Id: piqi-message-id
 Title: "PIQI Message Identifier"
-Description: "Identifier of the evaluated message, not the identifier of this report."
-Context: MeasureReport
+Description: "Identifier of the evaluated message, not the identifier of the MeasureReport or OperationOutcome."
+Context: MeasureReport, OperationOutcome
 * value[x] 1..1
 * value[x] only string
 
@@ -163,6 +163,14 @@ Context: MeasureReport
 * value[x] 1..1
 * value[x] only string
 
+Extension: PIQIFindings
+Id: piqi-findings
+Title: "PIQI Findings"
+Description: "Reference to the PIQI OperationOutcome containing findings from the same completed evaluation as this report."
+Context: MeasureReport
+* value[x] 1..1
+* value[x] only Reference(PIQIOperationOutcome)
+
 Profile: PIQIMeasureReport
 Parent: MeasureReport
 Id: piqi-measure-report
@@ -184,7 +192,8 @@ Description: "An R4 MeasureReport describing the quality evaluation of one messa
     PIQIMessageId named messageId 0..1 and
     PIQIInformationalResult named informationalResult 0..* and
     PIQIDetectionResult named detectionResult 0..* and
-    PIQIPlausibilityResult named plausibilityResult 0..*
+    PIQIPlausibilityResult named plausibilityResult 0..* and
+    PIQIFindings named findings 0..1
 * group ^slicing.discriminator.type = #pattern
 * group ^slicing.discriminator.path = "code"
 * group ^slicing.rules = #closed
@@ -297,6 +306,7 @@ Usage: #example
 * extension[sourceId].valueString = "Example Laboratory Feed"
 * extension[rubricName].valueString = "Simple Lab Observation Rubric"
 * extension[messageId].valueString = "example-lab-message-with-failures"
+* extension[findings].valueReference = Reference(piqi-operation-outcome-example)
 * group[message].id = "overall"
 * group[message].code = $PIQIResultGroup#message
 * group[message].population[numerator].code = $MeasurePopulation#numerator

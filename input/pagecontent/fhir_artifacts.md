@@ -28,6 +28,12 @@ Empty result arrays are represented by absence of the corresponding repeating el
 
 Counts and elapsed milliseconds use FHIR `unsignedInt`, whose range is smaller than the schema's unrestricted nonnegative integers. The profile does not define the score for a zero denominator, recalculate scores, or assume a rounding rule beyond the schema's whole-number percentages. Detection and plausibility JSON strings must contain objects; their contents are opaque and are not validated by this profile. FHIR strings cannot represent empty strings, so empty schema strings likewise require separate handling.
 
+#### Findings
+
+The optional `findings` extension references a [PIQI OperationOutcome](StructureDefinition-piqi-operation-outcome.html) for the same completed evaluation. The report and outcome can both carry the evaluated message ID and rubric name; these should agree when present, although they do not by themselves uniquely identify a particular evaluation run. Absence of the reference does not mean there were no findings.
+
+The OperationOutcome describes failed criterion evaluations, or states that there were no findings. It does not record passed or skipped evaluations and is therefore not a complete evaluation audit trail. Its issues may classify a failure by a failed prerequisite SAM's HDQT dimension, while a report's dimension stratifier may group scores by the assigned SAM's dimension; their counts need not match.
+
 #### Laboratory report example
 
 The [laboratory report example](MeasureReport-piqi-measure-report-example.html) adapts a report with ten passing criteria and four HDQT dimension strata. Relative to the submitted report:
@@ -40,5 +46,7 @@ The [laboratory report example](MeasureReport-piqi-measure-report-example.html) 
 The input did not supply elapsed time, channel, provider, source, message ID, critical failure count, or weighted totals. The example uses illustrative metadata and assumes each criterion was evaluated once, all ten passed, and all weights were one, giving zero critical failures and a weighted score of 100%. These values are not facts inferred from the submitted report. No data-class results are invented.
 
 The [second laboratory report](MeasureReport-piqi-measure-report-partial-example.html) shows seven of ten criteria passing; c4, c5, and c6 fail. Its overall score is 70%. The four HDQT strata retain their reported counts and scores, including 33.33% for the supplied approximate score of 0.3333 and count of 1 out of 3.
+
+The report links to an [example OperationOutcome](OperationOutcome-piqi-operation-outcome-example.html) describing those three failures. The missing reference range and performed date, and the prerequisite failures, are illustrative details not supplied in the original report.
 
 The [example rubric](https://github.com/jddamore/learnpiqi/blob/main/src/piqi/rubric.js) assigns each criterion a weight of one, so the example reports weighted totals of 7 and 10 and a weighted score of 70%, assuming each criterion was evaluated once. Its [model](https://github.com/jddamore/learnpiqi/blob/main/src/piqi/model.js) identifies the Lab Results data class; the report does not supply an instance count, so no data-class group is added. Run metadata is illustrative. The rubric does not specify criticality, so the required critical failure count of zero is also an example assumption, not a conclusion about the failed criteria. The same placeholder Measure limitation applies.
