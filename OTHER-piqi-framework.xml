@@ -9,6 +9,9 @@
 <artifactPageExtension value="-mappings"/>
 <artifact id="MeasureReport/piqi-measure-report-example" key="MeasureReport-piqi-measure-report-example" name="Example PIQI Laboratory MeasureReport"/>
 <artifact id="MeasureReport/piqi-measure-report-partial-example" key="MeasureReport-piqi-measure-report-partial-example" name="Example PIQI Laboratory MeasureReport with Failures"/>
+<artifact id="OperationOutcome/piqi-operation-outcome-example" key="OperationOutcome-piqi-operation-outcome-example" name="Example PIQI Laboratory OperationOutcome with Failures"/>
+<artifact id="OperationOutcome/piqi-operation-outcome-invalid-value-example" key="OperationOutcome-piqi-operation-outcome-invalid-value-example" name="Example PIQI OperationOutcome with an Invalid Value"/>
+<artifact id="OperationOutcome/piqi-operation-outcome-clean-example" key="OperationOutcome-piqi-operation-outcome-clean-example" name="Example PIQI OperationOutcome without Findings"/>
 <artifact id="MeasureReport/piqi-measure-report-error-example" key="MeasureReport-piqi-measure-report-error-example" name="Example Unsuccessful PIQI MeasureReport"/>
 <artifact id="StructureDefinition/piqi-channel" key="StructureDefinition-piqi-channel" name="PIQI Channel Mnemonic"/>
 <artifact id="StructureDefinition/PIQICodeableConcept" key="StructureDefinition-PIQICodeableConcept" name="PIQI Codeable Concept"/>
@@ -21,6 +24,10 @@
 <artifact id="StructureDefinition/piqi-detection-result" key="StructureDefinition-piqi-detection-result" name="PIQI Detection Result"/>
 <artifact id="StructureDefinition/PIQIRubric" key="StructureDefinition-PIQIRubric" name="PIQI Evaluation Rubric"/>
 <artifact id="StructureDefinition/piqi-rubric-name" key="StructureDefinition-piqi-rubric-name" name="PIQI Evaluation Rubric Name"/>
+<artifact id="StructureDefinition/piqi-finding" key="StructureDefinition-piqi-finding" name="PIQI Finding"/>
+<artifact id="StructureDefinition/piqi-findings" key="StructureDefinition-piqi-findings" name="PIQI Findings"/>
+<artifact id="ValueSet/piqi-hdqt" key="ValueSet-piqi-hdqt" name="PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions"/>
+<artifact id="CodeSystem/piqi-hdqt" key="CodeSystem-piqi-hdqt" name="PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions"/>
 <artifact id="StructureDefinition/piqi-informational-result" key="StructureDefinition-piqi-informational-result" name="PIQI Informational Result"/>
 <artifact id="StructureDefinition/piqi-measure-report" key="StructureDefinition-piqi-measure-report" name="PIQI MeasureReport"/>
 <artifact id="StructureDefinition/piqi-message-id" key="StructureDefinition-piqi-message-id" name="PIQI Message Identifier"/>
@@ -29,6 +36,7 @@
 <artifact id="StructureDefinition/piqi-model-type" key="StructureDefinition-piqi-model-type" name="PIQI Model Type"/>
 <artifact id="StructureDefinition/piqi-model-version" key="StructureDefinition-piqi-model-version" name="PIQI Model Version"/>
 <artifact id="StructureDefinition/PIQIObservationValue" key="StructureDefinition-PIQIObservationValue" name="PIQI Observation Value"/>
+<artifact id="StructureDefinition/piqi-operation-outcome" key="StructureDefinition-piqi-operation-outcome" name="PIQI OperationOutcome"/>
 <artifact id="StructureDefinition/piqi-plausibility-result" key="StructureDefinition-piqi-plausibility-result" name="PIQI Plausibility Result"/>
 <artifact id="StructureDefinition/PIQIRangeValue" key="StructureDefinition-PIQIRangeValue" name="PIQI Range Value"/>
 <artifact id="CodeSystem/piqi-result-group" key="CodeSystem-piqi-result-group" name="PIQI Result Group"/>

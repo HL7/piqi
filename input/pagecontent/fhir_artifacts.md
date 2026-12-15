@@ -28,6 +28,16 @@ Empty result arrays are represented by absence of the corresponding repeating el
 
 Counts and elapsed milliseconds use FHIR `unsignedInt`, whose range is smaller than the schema's unrestricted nonnegative integers. The profile does not define the score for a zero denominator, recalculate scores, or assume a rounding rule beyond the schema's whole-number percentages. Detection and plausibility JSON strings must contain objects; their contents are opaque and are not validated by this profile. FHIR strings cannot represent empty strings, so empty schema strings likewise require separate handling.
 
+### PIQI OperationOutcome
+
+The [PIQI OperationOutcome](StructureDefinition-piqi-operation-outcome.html) is a FHIR R4 representation of findings from a completed evaluation of one message against a PIQI rubric. It complements the MeasureReport: the report carries scores, while the OperationOutcome explains individual failures. It is not used when the evaluation itself could not be completed.
+
+Each failed criterion evaluation is represented by an `issue` with an HDQT dimension and a description. The finding extension identifies the evaluated model entity and assigned SAM, its scoring effect and criticality, and may also identify the rubric criterion sequence, element position, and failed prerequisite SAM. An issue may include a FHIRPath expression when the evaluated message is FHIR; PIQI model paths are not FHIRPath expressions into that message. Issue descriptions should avoid including message values.
+
+When there are no findings, the outcome uses a single informational issue to state that result. Passed and skipped evaluations are not individually recorded, so this profile is not a complete audit trail. A MeasureReport may optionally reference the outcome for the same evaluation as described above.
+
+Examples show [three laboratory failures](OperationOutcome-piqi-operation-outcome-example.html), an [invalid value in a FHIR message](OperationOutcome-piqi-operation-outcome-invalid-value-example.html), and an illustrative [evaluation without findings](OperationOutcome-piqi-operation-outcome-clean-example.html). The no-findings example is linked from the laboratory MeasureReport with ten passing criteria.
+
 #### Findings
 
 The optional `findings` extension references a [PIQI OperationOutcome](StructureDefinition-piqi-operation-outcome.html) for the same completed evaluation. The report and outcome can both carry the evaluated message ID and rubric name; these should agree when present, although they do not by themselves uniquely identify a particular evaluation run. Absence of the reference does not mean there were no findings.

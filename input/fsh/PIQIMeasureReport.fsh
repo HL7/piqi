@@ -261,6 +261,7 @@ Usage: #example
 * extension[sourceId].valueString = "Example Laboratory Feed"
 * extension[rubricName].valueString = "Simple Lab Observation Rubric"
 * extension[messageId].valueString = "example-lab-message"
+* extension[findings].valueReference = Reference(piqi-operation-outcome-clean-example)
 * group[message].id = "overall"
 * group[message].code = $PIQIResultGroup#message
 * group[message].population[numerator].code = $MeasurePopulation#numerator
