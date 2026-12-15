@@ -49,6 +49,8 @@ pages:
     title: General Guidance
   checklist.md:
     title: Implementer Checklist
+  reference.md:
+    title: Reference Implementation
   conformance-operation.md:
     title: Operation Conformance
   conformance-endpoint.md:
@@ -80,6 +82,7 @@ menu:
   Guidance:
     General Guidance: guidance.html
     Implementer Checklist: checklist.html 
+    Reference Implementation: reference.html
 
   Conformance:
     Operation Conformance: conformance-operation.html

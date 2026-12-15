@@ -66,6 +66,7 @@
 <page key="piqi_framework" name="PIQI Framework"/>
 <page key="glossary" name="PIQI Glossary"/>
 <page key="propose" name="Propose New Rubric"/>
+<page key="reference" name="Reference Implementation"/>
 <page key="sams" name="SAM Library"/>
 <page key="toc" name="Table of Contents"/>
 </specification>
