@@ -15,4 +15,4 @@ The model retains the source application's mapping paths as arrays, since the mo
 
 The example preserves Learn PIQI SAM names and represents the application's `system` and `codes` parameters with example `SYSTEM` and `CODES` mnemonics. These are application-specific conventions, not assertions that equivalent SAMs or parameters are available in a standard catalog. Implementers must align them with their own SAM definitions and parameter names before executing the rubric.
 
-The related [FHIR MeasureReport examples](fhir_artifacts.html#laboratory-report-example) illustrate scores from this laboratory scenario.
+The related [FHIR MeasureReport examples](fhir_artifacts.html#laboratory-report-example) illustrate scores from this laboratory scenario. Their corresponding OperationOutcome examples show [three failed criteria](OperationOutcome-piqi-operation-outcome-example.html) and [no findings](OperationOutcome-piqi-operation-outcome-clean-example.html).

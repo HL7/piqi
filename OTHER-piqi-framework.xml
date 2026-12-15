@@ -48,6 +48,7 @@
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page key="about" name="About"/>
+<page key="artifacts" name="Artifacts Summary"/>
 <page key="changes" name="Change History"/>
 <page deprecated="true" key="conformance" name="Conformance"/>
 <page key="requirements_and_use_case" name="Data Quality Use Cases"/>
@@ -60,8 +61,8 @@
 <page key="checklist" name="Implementer Checklist"/>
 <page key="conformance-operation" name="Operation Conformance"/>
 <page key="alliance" name="PIQI Alliance"/>
-<page key="artifacts" name="PIQI Artifacts"/>
 <page key="background" name="PIQI Background"/>
+<page key="examples" name="PIQI Examples"/>
 <page key="piqi_framework" name="PIQI Framework"/>
 <page key="glossary" name="PIQI Glossary"/>
 <page key="propose" name="Propose New Rubric"/>

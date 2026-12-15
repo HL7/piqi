@@ -57,8 +57,8 @@ pages:
     title: SAM Library
   fhir_artifacts.md:
     title: FHIR Artifacts
-  artifacts.md:
-    title: PIQI Artifacts
+  examples.md:
+    title: PIQI Examples
   about.md:
     title: About
   propose.md:
@@ -90,7 +90,7 @@ menu:
     PIQI Rubric: StructureDefinition-PIQIRubric.html
     Simple Assessment Module (SAM): StructureDefinition-PIQISAM.html
     SAM Library: sams.html
-    PIQI Examples: artifacts.html
+    PIQI Examples: examples.html
     FHIR Artifacts: fhir_artifacts.html
 
   Support:
