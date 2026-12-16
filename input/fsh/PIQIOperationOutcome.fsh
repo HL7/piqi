@@ -76,7 +76,7 @@ Context: OperationOutcome.issue
 * extension[entity] ^short = "Mnemonic of the model entity evaluated (e.g. LAB_REFRNG)"
 * extension[entity].value[x] 1..1
 * extension[entity].value[x] only string
-* extension[entity].valueString obeys pqi-mnemonic
+* extension[entity].valueString obeys piqi-mnemonic
 * extension[elementIndex] ^short = "Which element of the data class failed, counting from 1"
 * extension[elementIndex] ^definition = "Position of the element within its data class in the evaluated message, counting from 1. Omit when the criterion evaluates a whole data class or the patient."
 * extension[elementIndex].value[x] 1..1

@@ -44,6 +44,10 @@
 <artifact id="StructureDefinition/piqi-plausibility-result" key="StructureDefinition-piqi-plausibility-result" name="PIQI Plausibility Result"/>
 <artifact id="StructureDefinition/PIQIRangeValue" key="StructureDefinition-PIQIRangeValue" name="PIQI Range Value"/>
 <artifact id="CodeSystem/piqi-result-group" key="CodeSystem-piqi-result-group" name="PIQI Result Group"/>
+<artifact id="ValueSet/piqi-parameter-value-type" key="ValueSet-piqi-parameter-value-type" name="PIQI SAM Parameter Value Type"/>
+<artifact id="CodeSystem/piqi-parameter-value-type" key="CodeSystem-piqi-parameter-value-type" name="PIQI SAM Parameter Value Type"/>
+<artifact id="ValueSet/piqi-scoring-effect" key="ValueSet-piqi-scoring-effect" name="PIQI Scoring Effect"/>
+<artifact id="CodeSystem/piqi-scoring-effect" key="CodeSystem-piqi-scoring-effect" name="PIQI Scoring Effect"/>
 <artifact id="StructureDefinition/piqi-elapsed-time" key="StructureDefinition-piqi-elapsed-time" name="PIQI Scoring Elapsed Time"/>
 <artifact id="StructureDefinition/PIQISAM" key="StructureDefinition-PIQISAM" name="PIQI Simple Assessment Module"/>
 <artifact id="StructureDefinition/piqi-weighted-denominator" key="StructureDefinition-piqi-weighted-denominator" name="PIQI Weighted Denominator"/>
