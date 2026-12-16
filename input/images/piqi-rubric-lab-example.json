@@ -1,0 +1,186 @@
+{
+  "name": "Simple Lab Observation Rubric",
+  "mnemonic": "SIMPLE_LAB_OBSERVATION_RUBRIC",
+  "tenantUid": "00000000-0000-0000-0000-000000000000",
+  "description": "Illustrative rubric based on the Learn PIQI laboratory exercise.",
+  "version": 1,
+  "authorityName": "Illustrative example",
+  "model": {
+    "name": "Patient Clinical Model 1.0 (Example Lab Subset)",
+    "mnemonic": "PAT_CLINICAL_V1_EXAMPLE_LAB_SUBSET",
+    "version": 1
+  },
+  "source": {
+    "name": "Learn PIQI example",
+    "mnemonic": "LEARN.PIQI"
+  },
+  "criteria": [
+    {
+      "sequence": 1,
+      "description": "c1: Lab test present",
+      "entity": "LAB_TEST",
+      "samMnemonic": "Attr_IsPopulated",
+      "samNameOverride": "Lab test present",
+      "failureNameOverride": "Lab test is not present",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 2,
+      "description": "c2: Lab test has a LOINC code",
+      "entity": "LAB_TEST",
+      "samMnemonic": "Concept_HasCodingInSystem",
+      "samNameOverride": "Lab test has a LOINC code",
+      "failureNameOverride": "Lab test does not have a LOINC code",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [
+        {
+          "samParameterMnemonic": "SYSTEM",
+          "parameterValue": "LOINC",
+          "parameterValueTypeName": "Code System",
+          "parameterName": "system"
+        }
+      ],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 3,
+      "description": "c3: LOINC code is expected (glucose)",
+      "entity": "LAB_TEST",
+      "samMnemonic": "Concept_IsValidMember",
+      "samNameOverride": "LOINC code is expected (glucose)",
+      "failureNameOverride": "LOINC code is not an expected glucose code",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [
+        {
+          "samParameterMnemonic": "SYSTEM",
+          "parameterValue": "LOINC",
+          "parameterValueTypeName": "Code System",
+          "parameterName": "system"
+        },
+        {
+          "samParameterMnemonic": "CODES",
+          "parameterValue": "2339-0,2345-7,15074-8",
+          "parameterValueTypeName": "Simple List (CSV)",
+          "parameterName": "codes"
+        }
+      ],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 4,
+      "description": "c4: Reference range present",
+      "entity": "LAB_REFRNG",
+      "samMnemonic": "Attr_IsPopulated",
+      "samNameOverride": "Reference range present",
+      "failureNameOverride": "Reference range is not present",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 5,
+      "description": "c5: Reference range is valid",
+      "entity": "LAB_REFRNG",
+      "samMnemonic": "RangeValue_IsValid",
+      "samNameOverride": "Reference range is valid",
+      "failureNameOverride": "Reference range is not valid",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 6,
+      "description": "c6: Performed date is a valid date",
+      "entity": "LAB_PERFDT",
+      "samMnemonic": "Attr_IsDate",
+      "samNameOverride": "Performed date is a valid date",
+      "failureNameOverride": "Performed date is not a valid date",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 7,
+      "description": "c7: Result value present",
+      "entity": "LAB_RESVALUE",
+      "samMnemonic": "Attr_IsPopulated",
+      "samNameOverride": "Result value present",
+      "failureNameOverride": "Result value is not present",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 8,
+      "description": "c8: Result value is numeric",
+      "entity": "LAB_RESVALUE",
+      "samMnemonic": "ObservationValue_IsNumeric",
+      "samNameOverride": "Result value is numeric",
+      "failureNameOverride": "Result value is not numeric",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 9,
+      "description": "c9: Result unit present",
+      "entity": "LAB_RESUOM",
+      "samMnemonic": "Attr_IsPopulated",
+      "samNameOverride": "Result unit present",
+      "failureNameOverride": "Result unit is not present",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [],
+      "conditionalSamParameters": []
+    },
+    {
+      "sequence": 10,
+      "description": "c10: Result unit is from UCUM",
+      "entity": "LAB_RESUOM",
+      "samMnemonic": "Concept_HasCodingInSystem",
+      "samNameOverride": "Result unit is from UCUM",
+      "failureNameOverride": "Result unit is not from UCUM",
+      "conditionalSam": null,
+      "scoringEffect": "Scoring",
+      "scoringWeight": 1,
+      "criticalityIndicator": false,
+      "samParameters": [
+        {
+          "samParameterMnemonic": "SYSTEM",
+          "parameterValue": "UCUM",
+          "parameterValueTypeName": "Code System",
+          "parameterName": "system"
+        }
+      ],
+      "conditionalSamParameters": []
+    }
+  ]
+}

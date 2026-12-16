@@ -27,8 +27,10 @@ The original informative publication includes:
 This Cross-Paradigm Implementation Guide adds the following: 
 
 *   [Guidance](guidance.html) - This provides implementation guidance for authors of PIQI Models, Evaluation Rubrics, and Simple Assessment Modules (SAMs), and is organized into four areas: Model design, Evaluation Rubric design, Implementation architectures, and Advanced SAM patterns.
-*   [Conformance](conformance.html) - A PIQI Framework Scoring Endpoint Conformance Guide with key capabilities expected of PIQI implementers
-*   [Artifacts](artifacts.html) - A clinical data and claims data Model and Evaluation Rubric and Schema artifacts 
+* Conformance: 
+  * [Operation Conformance](conformance-operation.html): TBD
+  * [Endpoint Conformance](conformance-endpoint.html): TBD
+*   [Artifacts](artifacts.html): TBD
 
 Achieving higher data quality involves careful review and action throughout different stages of the health data lifecycle. However, the PIQI framework is primarily designed to objectively assess data quality at the point of data exchange—which is when data receivers first encounter the data. To best assess data quality, it's important to evaluate that data in as close to the format in which it was received as possible. When PIQI-based assessments uncover data quality issues, organizations should work to address these problems by consulting comprehensive, end-to-end standards for health record data quality, such as the following:
 
@@ -45,7 +47,7 @@ It's important to note that PIQI is not intended to assess clinical judgement or
 This Informative Document was made possible by the thoughtful contributions of the following people and organizations:
 
 Primary Authors:
-*   John D'Amore, More Informatics
+*   John D'Amore, More Informatics, Inc.
 *   Charlie Harp, Clinical Architecture, LLC
 *   Carol Macumber, Clinical Architecture, LLC
 *   Russell Ott, Deloitte Consulting LLP
@@ -66,18 +68,4 @@ Contributing Authors:
 *   Serafina Versaggi, Versaggi Health IT Consulting
 *   Andrew Sills, Deloitte Consulting LLP
 
-### Cross Version Analysis
 
-{% lang-fragment cross-version-analysis.xhtml %}
-
-### Dependency Table
-
-{% lang-fragment dependency-table.xhtml %}
-
-### Globals Statements
-
-{% lang-fragment globals-table.xhtml %}
-
-### IP Statements
-
-{% lang-fragment ip-statements.xhtml %}
