@@ -10,11 +10,6 @@ RuleSet: JsonEmptyArrayPresent(path)
 * {path} ^extension[+].url = "http://hl7.org/fhir/tools/StructureDefinition/json-empty-behavior"
 * {path} ^extension[=].valueCode = #present
 
-Invariant: pqr-mnemonic
-Description: "Rubric and source mnemonics are upper case letters, digits, underscores and dots"
-Severity: #error
-Expression: "matches('^[A-Z0-9_.]+$')"
-
 Invariant: pqr-uuid
 Description: "The tenant UID is a UUID"
 Severity: #error
@@ -72,7 +67,7 @@ Description: "The format in which a PIQI Evaluation Rubric is exchanged between 
 * mnemonic obeys piqi-mnemonic
 * tenantUid 1..1 string "Tenant that owns the rubric" "UUID of the tenant that owns this rubric."
 * tenantUid obeys pqr-uuid
-* description 1..1 string "Description of the rubric" "Free-text description of the rubric's purpose and scope. The property is always present, but may be null."
+* description 1..1 string "Description of the rubric" "Free-text description of the rubric's purpose and scope."
 * version 1..1 string "Version of the rubric" "Rubric version which can follow MAJOR.MINOR.PATCH  versioning."
 * authorityName 1..1 string "Authority the rubric is aligned to" "Name of the standards authority or program the rubric is aligned to (e.g. USCDI)."
 * model 1..1 BackboneElement "The model the rubric applies to" "Reference to the PIQI model that this rubric's criteria are evaluated against."

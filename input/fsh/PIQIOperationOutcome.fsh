@@ -1,37 +1,6 @@
 // PIQI OperationOutcome: criterion-level findings from evaluating one message against a PIQI rubric.
 // Scores are reported in PIQIMeasureReport; this profile explains which evaluations failed and why.
 
-Alias: $PIQIHDQT = http://hl7.org/xprod/ig/uv/piqi/CodeSystem/piqi-hdqt
-
-CodeSystem: PIQIHDQT
-Id: piqi-hdqt
-Title: "PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions"
-Description: "Dimensions of the PIQI Healthcare Data Quality Taxonomy (HDQT), used to classify why an evaluation failed. Each code has the form Category.Dimension."
-* ^status = #active
-* ^experimental = false
-* ^caseSensitive = true
-* ^content = #complete
-* #Availability.Missing "Missing" "An expected element is absent."
-* #Availability.Unpopulated "Unpopulated" "An attribute that should have a value is empty or null."
-* #Availability.Incomplete "Incomplete" "An element or complex attribute lacks information needed to represent it fully."
-* #Accuracy.InvalidFormat "Invalid format" "An attribute is not properly formatted for its expected data type."
-* #Accuracy.InvalidValue "Invalid value" "An attribute has a value, but the value does not meet the expectations for that attribute."
-* #Accuracy.InvalidGrouping "Invalid grouping" "The combination of attributes in an element or complex attribute is invalid."
-* #Conformance.InvalidMember "Invalid member" "A code is not a member of the stated code system or value set."
-* #Conformance.Incompatible "Incompatible" "A code comes from a code system or value set other than those the criterion accepts."
-* #Conformance.Obsolete "Obsolete" "A concept was not active in its code system or value set at the time of the event."
-* #Plausibility.ClinicallyImplausible "Clinically implausible" "An attribute or element is uncertain because of clinical considerations."
-* #Plausibility.TemporallyImplausible "Temporally implausible" "An attribute or element is uncertain because of when it occurs in the patient's timeline."
-* #Plausibility.SituationallyImplausible "Situationally implausible" "An attribute or element is uncertain because it conflicts with other elements or attributes."
-
-ValueSet: PIQIHDQTVS
-Id: piqi-hdqt
-Title: "PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions"
-Description: "All dimensions of the PIQI Healthcare Data Quality Taxonomy (HDQT)."
-* ^status = #active
-* ^experimental = false
-* include codes from system PIQIHDQT
-
 Invariant: piqi-scoring-effect-code
 Description: "The scoring effect is Scoring, Informational, Plausibility or Detection"
 Severity: #error

@@ -44,6 +44,10 @@
 <artifact id="StructureDefinition/piqi-plausibility-result" key="StructureDefinition-piqi-plausibility-result" name="PIQI Plausibility Result"/>
 <artifact id="StructureDefinition/PIQIRangeValue" key="StructureDefinition-PIQIRangeValue" name="PIQI Range Value"/>
 <artifact id="CodeSystem/piqi-result-group" key="CodeSystem-piqi-result-group" name="PIQI Result Group"/>
+<artifact id="ValueSet/piqi-sam-execution-type" key="ValueSet-piqi-sam-execution-type" name="PIQI SAM Execution Type"/>
+<artifact id="CodeSystem/piqi-sam-execution-type" key="CodeSystem-piqi-sam-execution-type" name="PIQI SAM Execution Type"/>
+<artifact id="ValueSet/piqi-sam-input-type" key="ValueSet-piqi-sam-input-type" name="PIQI SAM Input Type"/>
+<artifact id="CodeSystem/piqi-sam-input-type" key="CodeSystem-piqi-sam-input-type" name="PIQI SAM Input Type"/>
 <artifact id="ValueSet/piqi-parameter-value-type" key="ValueSet-piqi-parameter-value-type" name="PIQI SAM Parameter Value Type"/>
 <artifact id="CodeSystem/piqi-parameter-value-type" key="CodeSystem-piqi-parameter-value-type" name="PIQI SAM Parameter Value Type"/>
 <artifact id="ValueSet/piqi-scoring-effect" key="ValueSet-piqi-scoring-effect" name="PIQI Scoring Effect"/>
