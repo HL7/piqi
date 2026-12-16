@@ -13,6 +13,7 @@
 <artifact id="OperationOutcome/piqi-operation-outcome-invalid-value-example" key="OperationOutcome-piqi-operation-outcome-invalid-value-example" name="Example PIQI OperationOutcome with an Invalid Value"/>
 <artifact id="OperationOutcome/piqi-operation-outcome-clean-example" key="OperationOutcome-piqi-operation-outcome-clean-example" name="Example PIQI OperationOutcome without Findings"/>
 <artifact id="MeasureReport/piqi-measure-report-error-example" key="MeasureReport-piqi-measure-report-error-example" name="Example Unsuccessful PIQI MeasureReport"/>
+<artifact id="CodeSystem/piqi-cardinality" key="CodeSystem-piqi-cardinality" name="PIQI Cardinality"/>
 <artifact id="StructureDefinition/piqi-channel" key="StructureDefinition-piqi-channel" name="PIQI Channel Mnemonic"/>
 <artifact id="StructureDefinition/PIQICodeableConcept" key="StructureDefinition-PIQICodeableConcept" name="PIQI Codeable Concept"/>
 <artifact id="StructureDefinition/PIQICoding" key="StructureDefinition-PIQICoding" name="PIQI Coding"/>
