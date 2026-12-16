@@ -87,6 +87,7 @@ Description: "The format in which a PIQI model is defined and exchanged between 
 * dataClasses.cardinality 1..1 BackboneElement "Cardinality of the data class" "The cardinality of the data class in the root entity."
 * dataClasses.cardinality.name 1..1 string "Cardinality name" "Human-readable cardinality label (One, Zero to One, Zero to Many, One to Many)."
 * dataClasses.cardinality.mnemonic 1..1 code "Cardinality code" "Mnemonic code for the cardinality."
+* dataClasses.cardinality.mnemonic from PIQICardinalityVS (required)
 * dataClasses.attributes 1..* BackboneElement "The attributes of the data class" "The attributes belonging to this data class. These include two pseudo-attributes, of type Data Class and Element, which describe the data class itself and a single element of the data class."
 * dataClasses.attributes.name 1..1 string "Name of the attribute" "Human-readable name of the attribute."
 * dataClasses.attributes.mnemonic 1..1 string "Mnemonic for the attribute" "Short, unique mnemonic code for the attribute."
@@ -103,6 +104,7 @@ Description: "The format in which a PIQI model is defined and exchanged between 
 * dataClasses.attributes.attributeType 1..1 BackboneElement "Type of the attribute" "The type of the attribute."
 * dataClasses.attributes.attributeType.name 1..1 string "Attribute type name" "Human-readable attribute type label (Data Class, Element, Simple Attribute, Codeable Concept, Range Value, Observation Value)."
 * dataClasses.attributes.attributeType.mnemonic 1..1 code "Attribute type code" "Mnemonic code for the attribute type."
+* dataClasses.attributes.attributeType.mnemonic from PIQIAttributeTypeVS (required)
 * dataClasses.roles 0..* BackboneElement "Roles that attributes play in the data class" "Semantic role assignments mapping specific attributes in this data class to well-known roles (e.g., start/end datetime)."
 * insert JsonEmptyArrayEither(dataClasses.roles)
 * dataClasses.roles.roleTypeName 1..1 string "Name of the role" "Human-readable name of the semantic role played by the referenced attribute (e.g. Start Datetime)."
