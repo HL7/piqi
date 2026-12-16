@@ -28,7 +28,7 @@ Description: "Dimensions of the PIQI Healthcare Data Quality Taxonomy (HDQT), us
 
 ValueSet: PIQIHDQTVS
 Id: piqi-hdqt
-Title: "PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions Value Set"
+Title: "PIQI HDQT Dimensions Value Set"
 Description: "All dimensions of the PIQI Healthcare Data Quality Taxonomy (HDQT)."
 * ^status = #active
 * ^experimental = false

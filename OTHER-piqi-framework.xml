@@ -39,8 +39,8 @@
 <artifact id="StructureDefinition/piqi-rubric-name" key="StructureDefinition-piqi-rubric-name" name="PIQI Evaluation Rubric Name"/>
 <artifact id="StructureDefinition/piqi-finding" key="StructureDefinition-piqi-finding" name="PIQI Finding"/>
 <artifact id="StructureDefinition/piqi-findings" key="StructureDefinition-piqi-findings" name="PIQI Findings"/>
+<artifact id="ValueSet/piqi-hdqt" key="ValueSet-piqi-hdqt" name="PIQI HDQT Dimensions Value Set"/>
 <artifact id="CodeSystem/piqi-hdqt" key="CodeSystem-piqi-hdqt" name="PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions"/>
-<artifact id="ValueSet/piqi-hdqt" key="ValueSet-piqi-hdqt" name="PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions Value Set"/>
 <artifact id="StructureDefinition/piqi-informational-result" key="StructureDefinition-piqi-informational-result" name="PIQI Informational Result"/>
 <artifact id="StructureDefinition/piqi-measure-report" key="StructureDefinition-piqi-measure-report" name="PIQI MeasureReport"/>
 <artifact id="StructureDefinition/piqi-message-id" key="StructureDefinition-piqi-message-id" name="PIQI Message Identifier"/>
