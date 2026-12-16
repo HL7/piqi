@@ -24,10 +24,10 @@ This page describes how the PIQI Alliance relates to this guide. It covers which
 
 This guide defines the PIQI Framework itself. HL7 International publishes and maintains it through its normal processes, including balloting. The framework defines:
 
-- the structure of a [PIQI Model](piqi_model.html), a patient-oriented, flat information model made up of data classes;
-- the structure of an [PIQI Evaluation Rubric](evaluation.html), a use-case-specific collection of configured SAMs aligned to a PIQI Model
-- the role of Simple Assessment Modules (SAMs), logical tests that return pass, fail or skip;
-- the scoring method and output artifacts of evaluation  
+- the structure of a [PIQI Model](StructureDefinition-PIQIModelDefinition.html), a patient-oriented, flat information model made up of data classes;
+- the structure of an [PIQI Evaluation Rubric](StructureDefinition-PIQIRubric.html), a use-case-specific collection of configured SAMs aligned to a PIQI Model
+- the structure and roles of [Simple Assessment Modules (SAMs)](StructureDefinition-PIQISAM.html), logical tests that return pass, fail or skip;
+- the [output artifacts](outputs.html) of scoring and evaluation  
 
 #### The PIQI Alliance
 

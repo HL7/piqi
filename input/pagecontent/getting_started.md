@@ -122,7 +122,7 @@ A lab result comes in with a glucose value of 95 but no unit. The rubric include
 This brief introduction shows the key processes and components of the PIQI Framework, but this guide includes much more detail. Here are some places to explore next:
 
 - **Ready for a deeper dive?** Visit [PIQI Background](./background.html) and [PIQI Framework](./piqi_framework.html) to read in greater detail about the development and approach of the PIQI Framework.
-- **What's already available?** Visit the [PIQI Clinical Model/Rubric](./clinical_model_rubric.html) and [PIQI Claims Model/Rubric](./claims_model_rubric.html) to see how existing models and rubrics can be applied to your use case.
+- **What's already available?** Learn about the [PIQI Alliance](./alliance.html) and common models and rubrics that have gone through community review.
 - **Need to build a PIQI implementation?** See the [implementation guidance](./guidance.html), [operation conformance](./conformance-operation.html), [endpoint conformance](./conformance-endpoint.html), and [implementer checklist](checklist.html) for the PIQI Framework.
-- **Ready to design PIQI artifacts?** Visit the [PIQI Model](./piqi_model.html) and [PIQI Rubric](./evaluation.html) pages to view the artifact schemas. If you design artifacts for sharing, you can bring them to the [PIQI Alliance](/alliance.html).
+- **Ready to design PIQI artifacts?** Visit the [PIQI Model](./StructureDefinition-PIQIModelDefinition.html) and [PIQI Rubric](./StructureDefinition-PIQIRubric.html) pages to view the artifact schemas. If you design artifacts for sharing, you can bring them to the [PIQI Alliance](/alliance.html).
 - **Need to understand PIQI output?** Visit [FHIR Artifacts](./outputs.html) to learn how scoring data and audit logs can be examined and shared.

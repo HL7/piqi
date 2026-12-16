@@ -27,7 +27,7 @@ A [simple assessment module](sams.html) is a logical test that measures a specif
 
 #### Evaluation Rubric
 
-The [Evaluation Rubric](evaluation.html) component is a use case-oriented collection of simple assessments, organized hierarchically and aligned to the information model. Its role is to describe how each assessment relates to the acceptability of individual instance of an attribute, data class, data class element, and the overall data model submission for a given use case.
+The [Evaluation Rubric](./StructureDefinition-PIQIRubric.html) component is a use case-oriented collection of simple assessments, organized hierarchically and aligned to the information model. Its role is to describe how each assessment relates to the acceptability of individual instance of an attribute, data class, data class element, and the overall data model submission for a given use case.
 
 ### Framework Benefits
 
