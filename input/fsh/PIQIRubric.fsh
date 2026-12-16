@@ -32,7 +32,7 @@ Description: "The effect that the outcome of an evaluation rubric criterion has 
 
 ValueSet: PIQIScoringEffectVS
 Id: piqi-scoring-effect
-Title: "PIQI Scoring Effect"
+Title: "PIQI Scoring Effect Value Set"
 Description: "The effect that the outcome of an evaluation rubric criterion has on the score"
 * ^status = #active
 * ^experimental = false
@@ -51,7 +51,7 @@ Description: "How the value of a SAM parameter is to be interpreted"
 
 ValueSet: PIQIParameterValueTypeVS
 Id: piqi-parameter-value-type
-Title: "PIQI SAM Parameter Value Type"
+Title: "PIQI SAM Parameter Value Type Value Set"
 Description: "How the value of a SAM parameter is to be interpreted"
 * ^status = #active
 * ^experimental = false

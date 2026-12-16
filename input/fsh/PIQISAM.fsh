@@ -28,7 +28,7 @@ Description: "Dimensions of the PIQI Healthcare Data Quality Taxonomy (HDQT), us
 
 ValueSet: PIQIHDQTVS
 Id: piqi-hdqt
-Title: "PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions"
+Title: "PIQI Healthcare Data Quality Taxonomy (HDQT) Dimensions Value Set"
 Description: "All dimensions of the PIQI Healthcare Data Quality Taxonomy (HDQT)."
 * ^status = #active
 * ^experimental = false
@@ -51,7 +51,7 @@ Description: "The type of entity that a SAM expects as input"
 
 ValueSet: PIQISAMInputTypeVS
 Id: piqi-sam-input-type
-Title: "PIQI SAM Input Type"
+Title: "PIQI SAM Input Type Value Set"
 Description: "The type of entity that a SAM expects as input"
 * ^status = #active
 * ^experimental = false
@@ -73,7 +73,7 @@ Description: "The nature of the machinery that executes a SAM"
 
 ValueSet: PIQISAMExecutionTypeVS
 Id: piqi-sam-execution-type
-Title: "PIQI SAM Execution Type"
+Title: "PIQI SAM Execution Type Value Set"
 Description: "The nature of the machinery that executes a SAM"
 * ^status = #active
 * ^experimental = false

@@ -29,7 +29,7 @@ Description: "The cardinality of a data class in a PIQI model"
 
 ValueSet: PIQICardinalityVS
 Id: piqi-cardinality
-Title: "PIQI Cardinality"
+Title: "PIQI Cardinality Value Set"
 Description: "The cardinality of a data class in a PIQI model"
 * ^status = #active
 * ^experimental = false
@@ -51,7 +51,7 @@ Description: "The type of an attribute in a PIQI model. Data Class and Element a
 
 ValueSet: PIQIAttributeTypeVS
 Id: piqi-attribute-type
-Title: "PIQI Attribute Type"
+Title: "PIQI Attribute Type Value Set"
 Description: "The type of an attribute in a PIQI model"
 * ^status = #active
 * ^experimental = false

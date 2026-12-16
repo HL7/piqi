@@ -14,7 +14,7 @@ Description: "Possible outcomes of a criterion assessment in a PIQI audit."
 
 ValueSet: PIQIAssessmentStatusVS
 Id: piqi-assessment-status
-Title: "PIQI Assessment Status"
+Title: "PIQI Assessment Status Value Set"
 Description: "Possible outcomes of a criterion assessment in a PIQI audit."
 * ^status = #active
 * ^experimental = false
