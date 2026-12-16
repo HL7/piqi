@@ -57,8 +57,8 @@ pages:
     title: Endpoint Conformance
   sams.md:
     title: SAM Library
-  fhir_artifacts.md:
-    title: FHIR Artifacts
+  outputs.md:
+    title: PIQI Outputs
   examples.md:
     title: PIQI Examples
   about.md:
@@ -93,8 +93,8 @@ menu:
     PIQI Rubric: StructureDefinition-PIQIRubric.html
     Simple Assessment Module (SAM): StructureDefinition-PIQISAM.html
     SAM Library: sams.html
+    PIQI Outputs: outputs.html
     PIQI Examples: examples.html
-    FHIR Artifacts: fhir_artifacts.html
 
   Support:
     About: about.html

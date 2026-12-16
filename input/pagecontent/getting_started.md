@@ -125,4 +125,4 @@ This brief introduction shows the key processes and components of the PIQI Frame
 - **What's already available?** Visit the [PIQI Clinical Model/Rubric](./clinical_model_rubric.html) and [PIQI Claims Model/Rubric](./claims_model_rubric.html) to see how existing models and rubrics can be applied to your use case.
 - **Need to build a PIQI implementation?** See the [implementation guidance](./guidance.html), [operation conformance](./conformance-operation.html), [endpoint conformance](./conformance-endpoint.html), and [implementer checklist](checklist.html) for the PIQI Framework.
 - **Ready to design PIQI artifacts?** Visit the [PIQI Model](./piqi_model.html) and [PIQI Rubric](./evaluation.html) pages to view the artifact schemas. If you design artifacts for sharing, you can bring them to the [PIQI Alliance](/alliance.html).
-- **Need to understand PIQI output?** Visit [FHIR Artifacts](./fhir_artifacts.html) to learn how scoring data and audit logs can be examined and shared.
+- **Need to understand PIQI output?** Visit [FHIR Artifacts](./outputs.html) to learn how scoring data and audit logs can be examined and shared.

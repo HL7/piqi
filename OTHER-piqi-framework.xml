@@ -13,8 +13,17 @@
 <artifact id="OperationOutcome/piqi-operation-outcome-invalid-value-example" key="OperationOutcome-piqi-operation-outcome-invalid-value-example" name="Example PIQI OperationOutcome with an Invalid Value"/>
 <artifact id="OperationOutcome/piqi-operation-outcome-clean-example" key="OperationOutcome-piqi-operation-outcome-clean-example" name="Example PIQI OperationOutcome without Findings"/>
 <artifact id="MeasureReport/piqi-measure-report-error-example" key="MeasureReport-piqi-measure-report-error-example" name="Example Unsuccessful PIQI MeasureReport"/>
+<artifact id="ValueSet/piqi-assessment-status" key="ValueSet-piqi-assessment-status" name="PIQI Assessment Status"/>
+<artifact id="CodeSystem/piqi-assessment-status" key="CodeSystem-piqi-assessment-status" name="PIQI Assessment Status"/>
 <artifact id="ValueSet/piqi-attribute-type" key="ValueSet-piqi-attribute-type" name="PIQI Attribute Type"/>
 <artifact id="CodeSystem/piqi-attribute-type" key="CodeSystem-piqi-attribute-type" name="PIQI Attribute Type"/>
+<artifact id="StructureDefinition/PIQIAudit" key="StructureDefinition-PIQIAudit" name="PIQI Audit"/>
+<artifact id="StructureDefinition/PIQIAuditAssessmentItem" key="StructureDefinition-PIQIAuditAssessmentItem" name="PIQI Audit Assessment Item"/>
+<artifact id="StructureDefinition/PIQIAuditAttributeField" key="StructureDefinition-PIQIAuditAttributeField" name="PIQI Audit Attribute Field"/>
+<artifact id="StructureDefinition/PIQIAuditCodeableConceptData" key="StructureDefinition-PIQIAuditCodeableConceptData" name="PIQI Audit Codeable Concept Data"/>
+<artifact id="StructureDefinition/PIQIAuditDataClassInstance" key="StructureDefinition-PIQIAuditDataClassInstance" name="PIQI Audit Data Class Instance"/>
+<artifact id="StructureDefinition/PIQIAuditElementSummary" key="StructureDefinition-PIQIAuditElementSummary" name="PIQI Audit Element Summary"/>
+<artifact id="StructureDefinition/PIQIAuditedMessage" key="StructureDefinition-PIQIAuditedMessage" name="PIQI Audited Message"/>
 <artifact id="ValueSet/piqi-cardinality" key="ValueSet-piqi-cardinality" name="PIQI Cardinality"/>
 <artifact id="CodeSystem/piqi-cardinality" key="CodeSystem-piqi-cardinality" name="PIQI Cardinality"/>
 <artifact id="StructureDefinition/piqi-channel" key="StructureDefinition-piqi-channel" name="PIQI Channel Mnemonic"/>
@@ -50,6 +59,7 @@
 <artifact id="CodeSystem/piqi-sam-input-type" key="CodeSystem-piqi-sam-input-type" name="PIQI SAM Input Type"/>
 <artifact id="ValueSet/piqi-parameter-value-type" key="ValueSet-piqi-parameter-value-type" name="PIQI SAM Parameter Value Type"/>
 <artifact id="CodeSystem/piqi-parameter-value-type" key="CodeSystem-piqi-parameter-value-type" name="PIQI SAM Parameter Value Type"/>
+<artifact id="StructureDefinition/PIQIScoreResult" key="StructureDefinition-PIQIScoreResult" name="PIQI Score Result"/>
 <artifact id="ValueSet/piqi-scoring-effect" key="ValueSet-piqi-scoring-effect" name="PIQI Scoring Effect"/>
 <artifact id="CodeSystem/piqi-scoring-effect" key="CodeSystem-piqi-scoring-effect" name="PIQI Scoring Effect"/>
 <artifact id="StructureDefinition/piqi-elapsed-time" key="StructureDefinition-piqi-elapsed-time" name="PIQI Scoring Elapsed Time"/>
@@ -66,7 +76,6 @@
 <page key="requirements_and_use_case" name="Data Quality Use Cases"/>
 <page key="conformance-endpoint" name="Endpoint Conformance"/>
 <page deprecated="true" key="evaluation" name="Evaluation"/>
-<page key="fhir_artifacts" name="FHIR Artifacts"/>
 <page key="guidance" name="General Guidance"/>
 <page key="getting_started" name="Getting Started with the PIQI Framework"/>
 <page key="index" name="Home"/>
@@ -77,6 +86,7 @@
 <page key="examples" name="PIQI Examples"/>
 <page key="piqi_framework" name="PIQI Framework"/>
 <page key="glossary" name="PIQI Glossary"/>
+<page key="outputs" name="PIQI Outputs"/>
 <page key="propose" name="Propose New Rubric"/>
 <page key="reference" name="Reference Implementation"/>
 <page key="sams" name="SAM Library"/>
